@@ -72,13 +72,15 @@ Geocodio is a US and Canada geocoding API that converts addresses to coordinates
 
 Everything profiled for Geocodio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/geocodio/](https://apis.io/providers/geocodio/)** — or go straight to one of the APIs or properties below.
 
-### APIs (5)
+### APIs (7)
 
-- [Geocodio Batch API](https://apis.io/apis/geocodio/geocodio-batch-api/) — Geocode or reverse geocode up to 10,000 records per request.
-- [Geocodio Forward Geocoding API](https://apis.io/apis/geocodio/geocodio-forward-geocoding-api/) — Convert addresses into coordinates.
 - [Geocodio Lists API](https://apis.io/apis/geocodio/geocodio-lists-api/) — Asynchronous spreadsheet geocoding jobs.
-- [Geocodio Reverse Geocoding API](https://apis.io/apis/geocodio/geocodio-reverse-geocoding-api/) — Convert coordinates into addresses.
 - [Geocod.io](https://apis.io/apis/geocodio/geocodio/) — Address geocoding / reverse geocoding in bulk
+- [Geocodio Distance API](https://apis.io/apis/geocodio/geocodio-distance-api/) — Calculate distances between one origin and one or more destinations
+- [Geocodio Distance Jobs API](https://apis.io/apis/geocodio/geocodio-distance-jobs-api/) — Async distance matrix and one-to-one pairs job management
+- [Geocodio Distance Matrix API](https://apis.io/apis/geocodio/geocodio-distance-matrix-api/) — Calculate distances between multiple origins and multiple destinations, either as a full matrix or as one-to-one pairs
+- [Geocodio Geocode API](https://apis.io/apis/geocodio/geocodio-geocode-api/) — Geocode addresses to coordinates
+- [Geocodio Reverse API](https://apis.io/apis/geocodio/geocodio-reverse-api/) — Reverse geocode coordinates to addresses
 
 ### Published properties
 
@@ -96,6 +98,30 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Geocodio Agentic Access](https://apis.io/agentic-access/geocodio/geocodio-agentic-access/)
 
+#### JSON Schema (13)
+
+The data models the API reads and writes.
+
+- [BatchReverseGeocodeResponse](https://apis.io/schemas/geocodio/geocodio-batch-reverse-geocode-response/)
+- [DistanceMatrixJob](https://apis.io/schemas/geocodio/geocodio-distance-matrix-job/)
+- [DistanceMatrixJobCollection](https://apis.io/schemas/geocodio/geocodio-distance-matrix-job-collection/)
+- [DistanceMatrixJobCreated](https://apis.io/schemas/geocodio/geocodio-distance-matrix-job-created/)
+- [DistanceMatrixResponse](https://apis.io/schemas/geocodio/geocodio-distance-matrix-response/)
+- [DistanceResponse](https://apis.io/schemas/geocodio/geocodio-distance-response/)
+- [GeocodeResponse](https://apis.io/schemas/geocodio/geocodio-geocode-response/)
+- [ImportJob](https://apis.io/schemas/geocodio/geocodio-import-job/)
+- [ImportJobCreated](https://apis.io/schemas/geocodio/geocodio-import-job-created/)
+- [ListsCollection](https://apis.io/schemas/geocodio/geocodio-lists-collection/)
+- [ParseResponse](https://apis.io/schemas/geocodio/geocodio-parse-response/)
+- [ReverseGeocodeResponse](https://apis.io/schemas/geocodio/geocodio-reverse-geocode-response/)
+- [Warnings](https://apis.io/schemas/geocodio/geocodio-warnings/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Geocodio Context](https://apis.io/jsonld/geocodio/geocodio-context/)
+
 #### Collections (5)
 
 Postman and Open Collection request collections.
@@ -105,6 +131,12 @@ Postman and Open Collection request collections.
 - [Geocodio Batch Forward Geocoding API](https://apis.io/collections/geocodio/open-geocodio-forward-geocoding-api/)
 - [Geocodio Batch Lists API](https://apis.io/collections/geocodio/open-geocodio-lists-api/)
 - [Geocodio Batch Reverse Geocoding API](https://apis.io/collections/geocodio/open-geocodio-reverse-geocoding-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Geocodio API Rules](https://apis.io/rules/geocodio/geocodio-rules/)
 
 #### Security (4)
 
@@ -139,23 +171,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.geocod.io)
 - [Documentation](https://www.geocod.io/docs/)
+- [Getting started](https://www.geocod.io/guides/getting-started)
+- [Pricing](https://www.geocod.io/pricing)
 - [Blog](https://www.geocod.io/updates/rss.xml)
+- [Security](https://www.geocod.io/security)
+- [Compliance](https://www.geocod.io/security)
+- [Terms of service](https://www.geocod.io/terms-of-use)
+- [Privacy policy](https://www.geocod.io/privacy-policy)
 - [GitHub](https://github.com/Geocodio)
+- [Status](https://status.geocod.io)
 
 ## API Evangelist rating
 
-**Kin Score 30.7** — thin · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 35.1** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 60.0 |
-| Contract quality | 48.7 |
-| Contract governance | 0.0 |
-| Operational transparency | 21.1 |
+| Discoverability | 66.7 |
+| Contract quality | 56.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 21.4 |
 | Developer ergonomics | 31.0 |
-| Access clarity | 15.8 |
+| Access clarity | 17.0 |
 
-**Agent readiness 50.5** — agent-ready (gated down from agent-native)
+**Agent readiness 49.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -180,6 +219,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | partial |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 22.5** — Horizontal (data, software, accessibility, platform)
 

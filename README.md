@@ -72,10 +72,9 @@ Geocodio is a US and Canada geocoding API that converts addresses to coordinates
 
 Everything profiled for Geocodio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/geocodio/](https://apis.io/providers/geocodio/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (6)
 
 - [Geocodio Lists API](https://apis.io/apis/geocodio/geocodio-lists-api/) — Asynchronous spreadsheet geocoding jobs.
-- [Geocod.io](https://apis.io/apis/geocodio/geocodio/) — Address geocoding / reverse geocoding in bulk
 - [Geocodio Distance API](https://apis.io/apis/geocodio/geocodio-distance-api/) — Calculate distances between one origin and one or more destinations
 - [Geocodio Distance Jobs API](https://apis.io/apis/geocodio/geocodio-distance-jobs-api/) — Async distance matrix and one-to-one pairs job management
 - [Geocodio Distance Matrix API](https://apis.io/apis/geocodio/geocodio-distance-matrix-api/) — Calculate distances between multiple origins and multiple destinations, either as a full matrix or as one-to-one pairs
